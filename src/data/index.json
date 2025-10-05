@@ -1,0 +1,77 @@
+{
+  "skills": [
+    {
+      "id": "1",
+      "src": "./img/product-chain-1.png",
+      "title": "Front-End Development",
+      "description": "5+ years building responsive, accessible UIs with React.js, Angular, TypeScript/JavaScript, and HTML5/CSS3 (Material UI, Bootstrap). I turn complex requirements into clean, reusable components and smooth user experiences."
+    },
+    {
+      "id": "2",
+      "src": "./img/tag-1.png",
+      "title": "Backend & Database",
+      "description": "Hands-on with C# and ASP.NET for APIs and business logic, plus SQL Server/MySQL/MongoDB. Comfortable with stored procedures, optimized queries, and aggregation pipelines for robust, data-driven apps."
+    },
+    {
+      "id": "3",
+      "src": "./img/feather-pen-2.png",
+      "title": "DevOps & Agile Delivery",
+      "description": "Experienced with Git, Jenkins, Docker, and Jira for CI/CD and team visibility. I work in Agile/TDD environments to ship reliable features faster and maintain long-term code quality."
+    },
+    {
+      "id": "4",
+      "src": "./img/feather-pen-1.png",
+      "title": "Collaboration & Leadership",
+      "description": "Strong communicator and team player—used to cross-functional collaboration, mentoring juniors, and aligning technical decisions with stakeholder goals to deliver impact."
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "1",
+      "src": "./img/placeholder-image.png",
+      "title": "Restaurant Project",
+      "description": "A restaurant site built with HTML, CSS, and JavaScript. Deployed live with a responsive layout and dynamic UI.",
+      "link": "https://joycee26.github.io/Restaurant-Project/"
+    },
+    {
+      "id": "2",
+      "src": "./img/placeholder-image-1.png",
+      "title": "Weather App (React)",
+      "description": "Check current conditions and a multi-day forecast by city. Includes debounced search, API error handling, °C/°F toggle, and recent searches.",
+      "link": "https://rad-starlight-756fce.netlify.app/"
+    },
+    {
+      "id": "3",
+      "src": "./img/placeholder-image-2.png",
+      "title": "To-Do App (Angular)",
+      "description": "Task manager with CRUD, priorities, due dates, filters (All/Active/Completed), and localStorage persistence. Built with components, services, and Reactive Forms.",
+      "link": "https://todojd26.netlify.app/"
+    }
+  ],
+  "testimonial": [
+    {
+      "id": "1",
+      "count": "5",
+      "src": "./img/avatar-image.png",
+      "description": "Joycee consistently delivers clean, maintainable code and communicates tradeoffs clearly. She elevates team standards.",
+      "author_name": "Dianne Russell",
+      "author_designation": "Former Team Lead"
+    },
+    {
+      "id": "2",
+      "count": "5",
+      "src": "./img/avatar-image-1.png",
+      "description": "Great collaborator—she jumps in to help, mentors juniors, and keeps projects moving with thoughtful suggestions.",
+      "author_name": "Kristin Watson",
+      "author_designation": "Product Manager"
+    },
+    {
+      "id": "3",
+      "count": "5",
+      "src": "./img/avatar-image-2.png",
+      "description": "Strong across the stack: React/Angular on the front end and C#/DB on the back. Reliable and detail-oriented.",
+      "author_name": "Kathryn Murphy",
+      "author_designation": "Senior Engineer"
+    }
+  ]
+}
